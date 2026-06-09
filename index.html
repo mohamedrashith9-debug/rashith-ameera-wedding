@@ -1,0 +1,293 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Rashith & Ameera Wedding Invitation</title>
+  <meta name="description" content="Wedding invitation of Rashith and Ameera - 16 August 2026 at N.A.P Mahal, Ayangudi." />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Amiri:wght@400;700&family=Cormorant+Garamond:wght@400;500;600;700&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+
+  <style>
+    :root {
+      --bg:#f8f4ec; --cream:#fffaf1; --deep:#173227; --green:#244b38;
+      --gold:#c69a3a; --gold2:#e7cf91; --text:#2d281f; --muted:#766d5c;
+      --shadow:0 28px 70px rgba(23,50,39,.16);
+    }
+    *{box-sizing:border-box}
+    html{scroll-behavior:smooth}
+    body{
+      margin:0; font-family:Inter,sans-serif; color:var(--text);
+      background:
+      radial-gradient(circle at 15% 8%,rgba(198,154,58,.16),transparent 30%),
+      radial-gradient(circle at 88% 80%,rgba(36,75,56,.14),transparent 32%),
+      var(--bg);
+      overflow-x:hidden;
+    }
+    body:before{
+      content:""; position:fixed; inset:0; pointer-events:none; z-index:0; opacity:.18;
+      background-image:
+        linear-gradient(30deg, rgba(198,154,58,.32) 12%, transparent 12.5%, transparent 87%, rgba(198,154,58,.32) 87.5%, rgba(198,154,58,.32)),
+        linear-gradient(150deg, rgba(198,154,58,.32) 12%, transparent 12.5%, transparent 87%, rgba(198,154,58,.32) 87.5%, rgba(198,154,58,.32)),
+        linear-gradient(30deg, rgba(198,154,58,.32) 12%, transparent 12.5%, transparent 87%, rgba(198,154,58,.32) 87.5%, rgba(198,154,58,.32)),
+        linear-gradient(150deg, rgba(198,154,58,.32) 12%, transparent 12.5%, transparent 87%, rgba(198,154,58,.32) 87.5%, rgba(198,154,58,.32));
+      background-size:80px 140px;
+      background-position:0 0,0 0,40px 70px,40px 70px;
+    }
+    .page{position:relative;z-index:1}
+    h1,h2,h3{font-family:"Cormorant Garamond",serif;color:var(--deep);margin:0;font-weight:600}
+    .arabic,.bismillah{font-family:Amiri,serif;color:var(--gold)}
+    .small-caps{text-transform:uppercase;letter-spacing:.23em;font-size:12px;color:var(--muted);font-weight:600}
+    .opening{
+      position:fixed;inset:0;z-index:999;display:grid;place-items:center;padding:22px;
+      background:linear-gradient(135deg,#10271d,#1d4432 58%,#0b1c15);
+      transition:opacity .85s ease,visibility .85s ease;
+    }
+    .opening.hide{opacity:0;visibility:hidden}
+    .open-card{
+      width:min(520px,100%); min-height:620px; padding:42px 28px; text-align:center;
+      background:rgba(255,250,241,.96); border:1px solid rgba(198,154,58,.45);
+      border-radius:32px; box-shadow:0 42px 110px rgba(0,0,0,.35); position:relative; overflow:hidden;
+    }
+    .open-card:before{content:"";position:absolute;inset:18px;border:1px solid rgba(198,154,58,.25);border-radius:26px;pointer-events:none}
+    .bismillah{font-size:32px;margin:6px 0 28px}
+    .open-card h1{font-size:clamp(50px,11vw,86px);line-height:.9;margin:30px 0 18px}
+    .amp{display:block;color:var(--gold);font-family:Amiri,serif;font-size:.62em;margin:8px 0}
+    .subtitle{color:var(--muted);line-height:1.85;font-size:clamp(16px,2.2vw,20px)}
+    .pill{display:inline-flex;align-items:center;justify-content:center;margin:24px 0 28px;padding:12px 20px;border:1px solid rgba(198,154,58,.45);border-radius:999px;background:rgba(255,255,255,.58);color:var(--green);font-weight:600}
+    .btn,.open-btn{
+      border:0;cursor:pointer;text-decoration:none;border-radius:999px;padding:15px 25px;
+      background:linear-gradient(135deg,var(--gold),#e5c875);color:#18251d;
+      font-weight:700;text-transform:uppercase;letter-spacing:.06em;font-size:13px;
+      box-shadow:0 16px 34px rgba(198,154,58,.28);display:inline-flex;align-items:center;justify-content:center;gap:8px;
+      transition:.25s ease;
+    }
+    .btn:hover,.open-btn:hover{transform:translateY(-2px);box-shadow:0 22px 44px rgba(198,154,58,.38)}
+    .btn.secondary{background:white;color:var(--deep);border:1px solid rgba(23,50,39,.15);box-shadow:0 12px 28px rgba(23,50,39,.09)}
+    .hero{min-height:100svh;display:grid;place-items:center;padding:92px 18px 60px}
+    .shell{
+      width:min(1120px,100%);display:grid;grid-template-columns:1.04fr .96fr;gap:clamp(28px,5vw,64px);align-items:center;
+      padding:clamp(26px,5vw,70px);background:rgba(255,250,241,.84);border:1px solid rgba(198,154,58,.30);
+      border-radius:44px;box-shadow:var(--shadow);position:relative;overflow:hidden;backdrop-filter:blur(9px);
+    }
+    .shell:before{content:"";position:absolute;inset:16px;border:1px solid rgba(198,154,58,.20);border-radius:34px;pointer-events:none}
+    .hero h1{font-size:clamp(58px,8vw,112px);line-height:.88;margin:18px 0}
+    .arabic{font-size:27px;margin-bottom:16px}
+    .divider{width:96px;height:1px;background:var(--gold);margin:24px 0}
+    .grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px;margin:28px 0}
+    .info{background:rgba(255,255,255,.62);border:1px solid rgba(23,50,39,.12);border-radius:22px;padding:18px}
+    .info span{display:block;color:var(--muted);font-size:12px;text-transform:uppercase;letter-spacing:.14em;margin-bottom:8px;font-weight:600}
+    .info strong{font-size:16px;color:var(--deep);line-height:1.4}
+    .actions{display:flex;flex-wrap:wrap;gap:14px;margin-top:28px}
+    .arch-frame{min-height:600px;display:grid;place-items:end center}
+    .arch{
+      width:min(390px,90%);height:560px;border-radius:210px 210px 28px 28px;position:relative;overflow:hidden;
+      background:linear-gradient(180deg,rgba(255,255,255,.40),rgba(255,250,241,.92)),radial-gradient(circle at center 38%,rgba(231,207,145,.60),transparent 34%);
+      border:1px solid rgba(198,154,58,.42);box-shadow:inset 0 0 0 12px rgba(255,255,255,.23),0 24px 70px rgba(23,50,39,.15);
+    }
+    .arch:before{content:"";position:absolute;inset:22px;border-radius:190px 190px 20px 20px;border:1px solid rgba(23,50,39,.16)}
+    .moon{position:absolute;top:72px;left:50%;width:78px;height:78px;margin-left:-39px;border-radius:50%;box-shadow:-18px 0 0 var(--gold);opacity:.88}
+    .couple{position:absolute;bottom:52px;left:50%;transform:translateX(-50%);width:245px;height:304px}
+    .groom,.bride{position:absolute;bottom:0;background:#17221c;filter:drop-shadow(0 16px 20px rgba(0,0,0,.18))}
+    .groom{left:42px;width:64px;height:205px;border-radius:32px 32px 10px 10px}
+    .groom:before{content:"";position:absolute;top:-52px;left:10px;width:44px;height:52px;border-radius:50%;background:#17221c}
+    .groom:after{content:"";position:absolute;top:55px;left:22px;width:20px;height:110px;background:rgba(255,255,255,.10);border-radius:10px}
+    .bride{right:34px;width:104px;height:235px;clip-path:polygon(50% 0,78% 18%,96% 100%,4% 100%,22% 18%)}
+    .bride:before{content:"";position:absolute;top:-54px;left:30px;width:45px;height:54px;border-radius:50%;background:#17221c}
+    .bride:after{content:"";position:absolute;inset:28px 18px 0;background:rgba(255,255,255,.08);clip-path:polygon(50% 0,78% 18%,96% 100%,4% 100%,22% 18%)}
+    section{padding:86px 18px} .container{width:min(1080px,100%);margin:auto}
+    .section-head{text-align:center;margin-bottom:34px} .section-head h2{font-size:clamp(38px,6vw,68px)} .section-head p{color:var(--muted);line-height:1.8;max-width:680px;margin:14px auto 0}
+    .countdown{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;margin-top:32px}
+    .time-box{background:rgba(255,250,241,.90);border:1px solid rgba(198,154,58,.28);border-radius:26px;text-align:center;padding:24px 10px;box-shadow:0 16px 42px rgba(23,50,39,.08)}
+    .time-box strong{font-family:"Cormorant Garamond",serif;display:block;font-size:clamp(34px,7vw,64px);color:var(--deep);line-height:1}
+    .time-box span{display:block;color:var(--muted);text-transform:uppercase;letter-spacing:.18em;font-size:11px;margin-top:10px}
+    .cards{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:36px}
+    .card{background:rgba(255,255,255,.64);border:1px solid rgba(23,50,39,.12);border-radius:30px;padding:30px 24px;text-align:center;min-height:190px;box-shadow:0 14px 38px rgba(23,50,39,.08)}
+    .card h3{font-size:30px;margin:12px 0} .card p{margin:0;color:var(--muted);line-height:1.7}
+    .dua{background:linear-gradient(135deg,rgba(23,50,39,.96),rgba(36,75,56,.92));color:var(--cream);border-radius:38px;padding:clamp(34px,6vw,68px);text-align:center;box-shadow:var(--shadow);position:relative;overflow:hidden}
+    .dua:before{content:"";position:absolute;inset:18px;border:1px solid rgba(198,154,58,.35);border-radius:30px;pointer-events:none}
+    .dua h2{color:var(--cream);font-size:clamp(38px,6vw,68px)} .dua p{color:rgba(255,250,241,.82);line-height:1.9;max-width:760px;margin:18px auto 0;font-size:17px}
+    .quran{font-family:Amiri,serif;color:var(--gold2);font-size:clamp(24px,4vw,36px)}
+    .footer{padding:44px 18px 58px;text-align:center;color:var(--muted)}
+    .music-toggle{position:fixed;right:18px;bottom:18px;z-index:50;width:52px;height:52px;border-radius:50%;border:1px solid rgba(198,154,58,.55);background:rgba(255,250,241,.94);color:var(--deep);display:grid;place-items:center;cursor:pointer;box-shadow:0 12px 34px rgba(23,50,39,.18);font-size:20px}
+    @media(max-width:860px){.shell{grid-template-columns:1fr;border-radius:30px}.arch-frame{min-height:480px}.arch{height:460px}.couple{transform:translateX(-50%) scale(.78);transform-origin:bottom center}.cards{grid-template-columns:1fr}.grid{grid-template-columns:1fr}}
+    @media(max-width:560px){section{padding:64px 14px}.hero{padding-top:46px}.open-card{min-height:540px;padding:34px 22px}.open-card h1{font-size:54px}.countdown{grid-template-columns:repeat(2,1fr)}.actions .btn{width:100%}}
+  </style>
+</head>
+<body>
+  <noscript><div style="padding:16px;text-align:center;background:#fff3cd;color:#4a3b00;font-family:Arial,sans-serif">Please enable JavaScript to open the invitation properly.</div></noscript>
+  <div class="opening" id="opening">
+    <div class="open-card">
+      <div class="bismillah">بِسْمِ ٱللَّٰهِ ٱلرَّحْمَٰنِ ٱلرَّحِيمِ</div>
+      <div class="small-caps">Wedding Invitation</div>
+      <h1>Rashith<span class="amp">&</span>Ameera</h1>
+      <p class="subtitle" style="margin:auto;">Together with our families, we warmly invite you to join us in celebrating our blessed wedding ceremony.</p>
+      <div class="pill">16 August 2026 · 11:00 AM</div><br>
+      <button class="open-btn" id="openInvitationBtn" type="button">Open Invitation</button>
+    </div>
+  </div>
+
+  <main class="page">
+    <section class="hero">
+      <div class="shell">
+        <div>
+          <div class="arabic">وَمِنْ آيَاتِهِ أَنْ خَلَقَ لَكُم مِّنْ أَنفُسِكُمْ أَزْوَاجًا</div>
+          <div class="small-caps">The Wedding Celebration Of</div>
+          <h1>Rashith<span class="amp">&</span>Ameera</h1>
+          <div class="divider"></div>
+          <p class="subtitle">Together with our families, we warmly invite you to join us in celebrating our blessed wedding ceremony.</p>
+          <div class="grid">
+            <div class="info"><span>Date</span><strong>Sunday, 16 August 2026</strong></div>
+            <div class="info"><span>Time</span><strong>11:00 AM</strong></div>
+            <div class="info"><span>Venue</span><strong>N.A.P Mahal, Ayangudi</strong></div>
+          </div>
+          <div class="actions">
+            <a class="btn" href="#rsvp">RSVP Now</a>
+            <a class="btn secondary" target="_blank" rel="noopener" href="https://www.google.com/maps/place/N.A.P.MAHAL/@11.2183995,79.5382177,1238m/data=!3m2!1e3!4b1!4m6!3m5!1s0x3a54d76c5417a8d3:0xc7de94597b5dc8c3!8m2!3d11.2183995!4d79.540798!16s%2Fg%2F11f2wbsxfg?entry=ttu&g_ep=EgoyMDI2MDYwMy4xIKXMDSoASAFQAw%3D%3D">View Map</a>
+          </div>
+        </div>
+        <div class="arch-frame">
+          <div class="arch">
+            <div class="moon"></div>
+            <div class="couple"><div class="groom"></div><div class="bride"></div></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section>
+      <div class="container">
+        <div class="section-head">
+          <div class="small-caps">Counting Down To The Day</div>
+          <h2>Save The Date</h2>
+          <p>We look forward to celebrating this special occasion with your presence and blessings.</p>
+        </div>
+        <div class="countdown">
+          <div class="time-box"><strong id="days">0</strong><span>Days</span></div>
+          <div class="time-box"><strong id="hours">0</strong><span>Hours</span></div>
+          <div class="time-box"><strong id="minutes">0</strong><span>Minutes</span></div>
+          <div class="time-box"><strong id="seconds">0</strong><span>Seconds</span></div>
+        </div>
+      </div>
+    </section>
+
+    <section>
+      <div class="container">
+        <div class="section-head"><div class="small-caps">Wedding Details</div><h2>Join Our Celebration</h2></div>
+        <div class="cards">
+          <div class="card"><div style="font-size:28px">📅</div><h3>Date</h3><p>Sunday<br><strong>16 August 2026</strong></p></div>
+          <div class="card"><div style="font-size:28px">🕚</div><h3>Time</h3><p>The ceremony will begin at<br><strong>11:00 AM</strong></p></div>
+          <div class="card"><div style="font-size:28px">📍</div><h3>Venue</h3><p><strong>N.A.P Mahal</strong><br>Ayangudi</p></div>
+        </div>
+      </div>
+    </section>
+
+    <section id="rsvp">
+      <div class="container">
+        <div class="dua">
+          <div class="small-caps" style="color:var(--gold2);">Your Presence Is Requested</div>
+          <h2>RSVP</h2>
+          <p>Kindly confirm your attendance so the families can make the necessary arrangements.</p>
+          <div class="actions" style="justify-content:center">
+            <a class="btn" target="_blank" rel="noopener" href="https://docs.google.com/forms/d/e/1FAIpQLScCC27pKjjXPBTyfiHnMMhtr7c_-bh8kPY3Ll0i9pG-fEpK0w/viewform?usp=dialog">Fill RSVP Form</a>
+            <a class="btn secondary" target="_blank" rel="noopener" href="https://www.google.com/maps/place/N.A.P.MAHAL/@11.2183995,79.5382177,1238m/data=!3m2!1e3!4b1!4m6!3m5!1s0x3a54d76c5417a8d3:0xc7de94597b5dc8c3!8m2!3d11.2183995!4d79.540798!16s%2Fg%2F11f2wbsxfg?entry=ttu&g_ep=EgoyMDI2MDYwMy4xIKXMDSoASAFQAw%3D%3D">Open Venue Map</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section>
+      <div class="container">
+        <div class="dua">
+          <div class="quran">وَجَعَلَ بَيْنَكُم مَّوَدَّةً وَرَحْمَةً</div>
+          <p>“And He placed between you affection and mercy.”<br><span style="color:var(--gold2);">Surah Ar-Rum 30:21</span></p>
+          <p>Thank you for being part of our special day. Your duas and blessings mean the world to us.</p>
+        </div>
+      </div>
+    </section>
+
+    <footer class="footer">Rashith & Ameera · 16 August 2026 · N.A.P Mahal, Ayangudi</footer>
+  </main>
+
+  <button class="music-toggle" id="musicToggle" title="Music">♪</button>
+
+  <script>
+    const eventDate = new Date("2026-08-16T11:00:00+05:30").getTime();
+    function updateCountdown(){
+      const now = new Date().getTime();
+      const distance = eventDate - now;
+      if(distance <= 0){
+        ["days","hours","minutes","seconds"].forEach(id => document.getElementById(id).textContent = "0");
+        return;
+      }
+      document.getElementById("days").textContent = Math.floor(distance/(1000*60*60*24));
+      document.getElementById("hours").textContent = Math.floor((distance/(1000*60*60))%24);
+      document.getElementById("minutes").textContent = Math.floor((distance/(1000*60))%60);
+      document.getElementById("seconds").textContent = Math.floor((distance/1000)%60);
+    }
+    updateCountdown(); setInterval(updateCountdown, 1000);
+
+    const opening = document.getElementById("opening");
+    const openBtn = document.getElementById("openInvitationBtn");
+
+    function openInvitation(){
+      opening.classList.add("hide");
+      document.body.style.overflow = "auto";
+      try { startMusic(); } catch(e) { console.log("Music not started:", e); }
+    }
+
+    if(openBtn){
+      openBtn.addEventListener("click", openInvitation);
+      openBtn.addEventListener("touchend", function(e){
+        e.preventDefault();
+        openInvitation();
+      }, {passive:false});
+    }
+
+    let audioCtx, isPlaying = false, intervalId;
+    const musicToggle = document.getElementById("musicToggle");
+
+    function playTone(freq, start, dur, gainValue){
+      const osc = audioCtx.createOscillator();
+      const gain = audioCtx.createGain();
+      osc.type = "sine";
+      osc.frequency.value = freq;
+      gain.gain.setValueAtTime(0, start);
+      gain.gain.linearRampToValueAtTime(gainValue, start + 0.08);
+      gain.gain.exponentialRampToValueAtTime(0.0001, start + dur);
+      osc.connect(gain);
+      gain.connect(audioCtx.destination);
+      osc.start(start);
+      osc.stop(start + dur + 0.05);
+    }
+
+    function playLoop(){
+      if(!audioCtx || !isPlaying) return;
+      const now = audioCtx.currentTime;
+      const notes = [392, 440, 493.88, 587.33, 493.88, 440, 392, 329.63];
+      notes.forEach((n, i) => playTone(n, now + i * 0.55, 0.5, 0.035));
+      [196, 220, 246.94, 293.66].forEach((n, i) => playTone(n, now + i * 1.1, 1.05, 0.022));
+    }
+
+    function startMusic(){
+      if(isPlaying) return;
+      audioCtx = audioCtx || new (window.AudioContext || window.webkitAudioContext)();
+      isPlaying = true;
+      musicToggle.textContent = "♫";
+      playLoop();
+      intervalId = setInterval(playLoop, 4400);
+    }
+
+    function stopMusic(){
+      isPlaying = false;
+      musicToggle.textContent = "♪";
+      if(intervalId) clearInterval(intervalId);
+    }
+
+    musicToggle.addEventListener("click", () => {
+      if(isPlaying) stopMusic(); else startMusic();
+    });
+  </script>
+</body>
+</html>
